@@ -8,7 +8,7 @@ import io
 # --- 1. CONFIGURATION ---
 CLASS_LABELS = ["Pothole", "Manhole", "Normal"]
 IMG_SHAPE = 299
-MODEL_V3_PATH = "InceptionV3_3_class_pothole_manhole_E40_LR-5.keras"
+MODEL_V3_PATH = "InceptionV3_3_class_pothole_manhole_E20_LR-5.keras"
 MODEL_IRV2_PATH = "InceptionResNetV2_3_class_pothole_manhole_E20_LR-5.keras"
 
 # --- Inject CSS for Custom Button Color ---
